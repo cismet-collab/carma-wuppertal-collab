@@ -10,7 +10,7 @@ import meinStandpunktMarkerMitKompass from "../stadtplan/assets/MeinStandpunktMa
 import meinStandpunktMarkerDoppel from "../stadtplan/assets/meinStandpunktMarkerDoppel.jpg";
 import {
   MeinStandortText,
-  StadtplanTagNachtText,
+  VektorStadtplanTagNachtText,
   OpenStreetMapText, 
   LuftbildkarteText,
   InKartePositionierenText,
@@ -75,7 +75,7 @@ export const KompaktanleitungSection = ({
                         </p>
 
                         <ul>
-                          <StadtplanTagNachtText />
+                          <VektorStadtplanTagNachtText />
                           <OpenStreetMapText />
                           <LuftbildkarteText />
                         </ul>
