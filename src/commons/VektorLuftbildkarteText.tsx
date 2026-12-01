@@ -24,7 +24,7 @@ const VektorLuftbildkarteText = ({
         NB-GDIKOM C
       </a>
       ). (2) Kartenebenen des Stadtplans (Tag): <strong>Grundriss</strong> als 
-      Kartenhintergrund unterhalb des Luftbildes und <strong>Kartenschrift</strong> 
+      Kartenhintergrund unterhalb des Luftbildes und <strong>Kartenschrift</strong>{" "} 
       zur Überlagerung des Luftbildes {details}.
     </li>
   );
