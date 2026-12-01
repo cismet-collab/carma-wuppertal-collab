@@ -13,9 +13,18 @@ const VektorStadtplanTagNachtText = ({
       </a>{" "} 
       für die Stadt Wuppertal. Datengrundlagen: Amtliches 
       Liegenschaftskatasterinformationssystem (ALKIS) Wuppertal 
-      (© Stadt Wuppertal, Datenlizenz Deutschland - Zero - Version 2.0), 
-      OpenStreetMap (© OpenStreetMap contributors, ODbL) und 
-      basemap.de Web Vektor (© 2026 basemap.de / BKG, 
+      (© Stadt Wuppertal,{" "}
+      <a target="_legal" href="https://www.govdata.de/dl-de/zero-2-0">
+        Datenlizenz Deutschland - Zero - Version 2.0
+      </a>, 
+      OpenStreetMap (© OpenStreetMap contributors,{" "}
+      <a
+        target="_legal"
+        href="https://www.opendatacommons.org/licenses/odbl/1.0/"
+      >
+        ODbL
+      </a>{" "} 
+      und basemap.de Web Vektor (© 2026 basemap.de / BKG, 
       Datenquellen: © GeoBasis-DE, CC BY 4.0). Zusammenführung 
       der Daten durch die cismet GmbH, ebenso Style-Definitionen 
       für die Tag- und Nachtdarstellung in enger Anlehnung an die 
