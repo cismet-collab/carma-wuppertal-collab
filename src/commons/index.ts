@@ -9,5 +9,6 @@ export { default as StadtplanTagNachtText } from "./StadtplanTagNachtText";
 export { default as VektorStadtplanTagNachtText } from "./VektorStadtplanTagNachtText";
 export { default as OpenStreetMapText } from "./OpenStreetMapText";
 export { default as LuftbildkarteText } from "./LuftbildkarteText";
+export { default as VektorLuftbildkarteText } from "./VektorLuftbildkarteText";
 export { default as InKartePositionierenText } from "./InKartePositionierenText";
 export { default as genericSecondaryInfoFooterFactory } from "./genericSecondaryInfoFooterFactory";

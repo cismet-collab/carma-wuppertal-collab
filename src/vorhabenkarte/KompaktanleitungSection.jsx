@@ -12,7 +12,7 @@ import {
   MeinStandortText,
   VektorStadtplanTagNachtText,
   OpenStreetMapText, 
-  LuftbildkarteText,
+  VektorLuftbildkarteText,
   InKartePositionierenText,
 } from "../commons";
 import FuzzySearchParagraph from "../commons/FuzzySearchParagraph";
@@ -77,7 +77,7 @@ export const KompaktanleitungSection = ({
                         <ul>
                           <VektorStadtplanTagNachtText />
                           <OpenStreetMapText />
-                          <LuftbildkarteText />
+                          <VektorLuftbildkarteText />
                         </ul>
                       </div>
                     ),
