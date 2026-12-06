@@ -1,4 +1,4 @@
-import { MenuFooter_MapLibre } from "../commons";
+import { MenuFooter_MapLibre_Vektorstadtplan } from "../commons";
 
 interface FooterProps {
   version: string;
@@ -10,7 +10,7 @@ export const Footer = ({
   setAppMenuActiveMenuSection,
 }: FooterProps) => {
   return (
-    <MenuFooter_MapLibre
+    <MenuFooter_MapLibre_Vektorstadtplan
       title="Vorhabenkarte Wuppertal"
       version={version}
       setAppMenuActiveMenuSection={setAppMenuActiveMenuSection}

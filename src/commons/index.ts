@@ -4,6 +4,7 @@ export { default as GenericDigitalTwinReferenceTextComponent } from "./GenericDi
 export { default as GenericDigitalTwinReferenceSection } from "./GenericDigitalTwinReferenceSection";
 export { default as MenuFooter } from "./MenuFooter";
 export { default as MenuFooter_MapLibre } from "./MenuFooter_MapLibre";
+export { default as MenuFooter_MapLibre_Vektorstadtplan } from "./MenuFooter_MapLibre_Vektorstadtplan";
 export { default as MeinStandortText } from "./MeinStandortText";
 export { default as StadtplanTagNachtText } from "./StadtplanTagNachtText";
 export { default as VektorStadtplanTagNachtText } from "./VektorStadtplanTagNachtText";
