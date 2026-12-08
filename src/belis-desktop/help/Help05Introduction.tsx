@@ -2,7 +2,7 @@ const Help05Introduction = () => {
   return (
     <div style={{ display: "flex", flexDirection: "column", width: "100%" }}>
       <span>
-        <strong>BelIS Desktop</strong> ist die Fachanwendung zur Verwaltung der
+        <strong>BelIS</strong> ist die Fachanwendung zur Verwaltung der
         Straßenbeleuchtung der Stadt Wuppertal (Beleuchtungs-Informations-System).
         Auf einer interaktiven Karte pflegen Sie die Beleuchtungsinfrastruktur
         &ndash; <strong>Leuchten</strong>, <strong>Standorte/Masten</strong>,{" "}

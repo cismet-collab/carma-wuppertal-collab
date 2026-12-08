@@ -4,12 +4,12 @@ const Component = () => {
   return (
     <GenericModalMenuSection
       sectionKey="ueber-belis"
-      sectionTitle="Über BelIS Desktop"
+      sectionTitle="Über BelIS"
       sectionBsStyle="warning"
       sectionContent={
         <div>
           <p>
-            BelIS Desktop verwaltet die Beleuchtungsinfrastruktur der Stadt
+            BelIS verwaltet die Beleuchtungsinfrastruktur der Stadt
             Wuppertal als Sammlung von <strong>Fachobjekten</strong> auf einer
             Karte. Jeder Objekttyp hat eine eigene Kennzeichnung:
           </p>

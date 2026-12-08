@@ -4,7 +4,7 @@ interface HelpFooterProps {
 }
 
 const HelpFooter: React.FC<HelpFooterProps> = ({
-  title = "BelIS Desktop",
+  title = "BelIS",
   version,
 }) => {
   return (
