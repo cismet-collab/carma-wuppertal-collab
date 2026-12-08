@@ -1,5 +1,5 @@
 const headerText = "Hinweis";
-const bodyText = `LagIS-Desktop kann auf diesem Bildschirm nicht ausgeführt werden.
+const bodyText = `LagIS kann auf diesem Bildschirm nicht ausgeführt werden.
 Bitte verwenden Sie ein Gerät mit größerem Display, um fortzufahren.`;
 const confirmButtonText = "Ok";
 const isHardMode = true;
