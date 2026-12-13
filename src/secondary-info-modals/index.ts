@@ -1,23 +1,37 @@
-// Dynamically import all .tsx, .jsx, and .js files in this directory except index.tsx/js/jsx and *.stories.tsx/js/jsx
-const modules = import.meta.glob("./*.{tsx,jsx,js}", { eager: true });
+import {
+  createElement,
+  lazy,
+  Suspense,
+  type ComponentType,
+} from "react";
 
-const SIMComponentDictionary: Record<string, React.ComponentType<any>> = {};
+// Every modal in this directory, loaded when it is first shown: several of
+// them bring chart.js, and an eager glob would also pull in the stories
+// (and Storybook with them) into every app that imports this dictionary.
+const loaders = import.meta.glob<{ default?: ComponentType<any> }>([
+  "./*.{tsx,jsx,js}",
+  "!./index.{tsx,jsx,js}",
+  "!./*.stories.{tsx,jsx,js}",
+  "!./*.data.{tsx,jsx,js}",
+]);
 
-for (const path in modules) {
-  // Skip this file if it matches index.tsx/js/jsx or any .stories.tsx/js/jsx file
-  if (
-    /index\.(tsx|jsx|js)$/.test(path) ||
-    /\.stories\.(tsx|jsx|js)$/.test(path) ||
-    /\.data\.(tsx|jsx|js)$/.test(path)
-  )
-    continue;
+const SIMComponentDictionary: Record<string, ComponentType<any>> = {};
+
+for (const path in loaders) {
   // Extract the filename without extension, e.g. './HelpTextDemo.tsx' -> 'HelpTextDemo'
   const match = path.match(/\.\/(.*)\.(tsx|jsx|js)$/);
-  if (match && (modules[path] as any)?.default) {
-    // Convert to camelCase: HelpTextDemo -> helpTextDemo
-    const key = match[1].charAt(0).toLowerCase() + match[1].slice(1);
-    SIMComponentDictionary[key] = (modules[path] as any).default;
-  }
+  if (!match) continue;
+  const LazyModal = lazy(() =>
+    loaders[path]().then((module) => ({
+      default: module.default ?? (() => null),
+    }))
+  );
+  const Modal = (props: Record<string, unknown>) =>
+    createElement(Suspense, { fallback: null }, createElement(LazyModal, props));
+  Modal.displayName = match[1];
+  // Convert to camelCase: HelpTextDemo -> helpTextDemo
+  const key = match[1].charAt(0).toLowerCase() + match[1].slice(1);
+  SIMComponentDictionary[key] = Modal;
 }
 
 export default SIMComponentDictionary;
