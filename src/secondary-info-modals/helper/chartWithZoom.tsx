@@ -2,7 +2,6 @@ import { useMemo, useRef, useState } from "react";
 import type { ChartOptions } from "chart.js";
 import { Chart as ChartJS } from "chart.js";
 import { Bar, Line } from "react-chartjs-2";
-import type { ChartJSOrUndefined } from "react-chartjs-2/dist/types";
 import zoomPlugin from "chartjs-plugin-zoom";
 
 // Zoom in den Diagrammen der Datenblaetter, siehe cismet/wupp#4117. Einmal
@@ -51,7 +50,7 @@ export const ChartWithZoom = ({
   options: ChartOptions<"line" | "bar">;
   height?: number;
 }) => {
-  const ref = useRef<ChartJSOrUndefined<"line" | "bar">>(null);
+  const ref = useRef<ChartJS<"line" | "bar"> | undefined>(null);
   const [zoomed, setZoomed] = useState(false);
 
   // Der Rueckmeldung der Schaltflaeche wegen wird onZoomComplete hier

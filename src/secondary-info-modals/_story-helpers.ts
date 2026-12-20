@@ -1,5 +1,5 @@
 import { useEffect, useCallback } from "react";
-import { useArgs } from "@storybook/core/preview-api";
+import { useArgs } from "storybook/internal/preview-api";
 
 type SimArgs = { Beispiele: string; Feature?: any };
 
