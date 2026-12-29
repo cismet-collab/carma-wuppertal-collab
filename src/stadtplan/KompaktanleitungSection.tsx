@@ -9,9 +9,9 @@ import Section from "react-cismap/topicmaps/menu/Section";
 import PoiZusammen from "./assets/poi_zusammen.png";
 import Keinethemenausw from "./assets/sf_keinethemenausw.png";
 import {
-  StadtplanTagNachtText,
+  VektorStadtplanTagNachtText,
   OpenStreetMapText, 
-  LuftbildkarteText,
+  VektorLuftbildkarteText,
   InKartePositionierenText,
 } from "../commons";
 import FuzzySearchParagraph from "../commons/FuzzySearchParagraph";
@@ -43,9 +43,9 @@ export const KompaktanleitungSection = () => {
                         </p>
 
                         <ul>
-                          <StadtplanTagNachtText />
+                          <VektorStadtplanTagNachtText />
                           <OpenStreetMapText />
-                          <LuftbildkarteText />
+                          <VektorLuftbildkarteText />
                         </ul>
 
                         <p>
